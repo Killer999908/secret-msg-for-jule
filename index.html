@@ -1,0 +1,94 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>A Hidden Secret</title>  
+    <style>  
+        /* CSS for a beautiful and mysterious design */  
+        body {  
+            background-color: #1a1a2e; /* Dark blue for mystery */  
+            color: #ffffff; /* White text for contrast */  
+            font-family: 'Arial', sans-serif;  
+            text-align: center;  
+            padding: 50px;  
+            background-image: url('https://example.com/starry-sky.jpg'); /* Replace with a free romantic image URL, e.g., from Unsplash */  
+            background-size: cover;  
+        }  
+        h1 {  
+            font-size: 2.5em;  
+            color: #e94560; /* Soft pink for romance */  
+            margin-bottom: 20px;  
+            animation: fadeIn 2s ease-in;  
+        }  
+        p {  
+            font-size: 1.2em;  
+            margin-bottom: 30px;  
+        }  
+        .puzzle-box {  
+            background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent box */  
+            padding: 20px;  
+            border-radius: 10px;  
+            margin: 0 auto;  
+            width: 80%;  
+            max-width: 600px;  
+        }  
+        input {  
+            padding: 10px;  
+            margin: 10px;  
+            border: none;  
+            border-radius: 5px;  
+        }  
+        button {  
+            background-color: #e94560;  
+            color: white;  
+            padding: 10px 20px;  
+            border: none;  
+            border-radius: 5px;  
+            cursor: pointer;  
+            transition: background-color 0.3s;  
+        }  
+        button:hover {  
+            background-color: #ff6b6b;  
+        }  
+        .confession {  
+            display: none; /* Hidden until puzzle is solved */  
+            margin-top: 40px;  
+            font-size: 1.5em;  
+            color: #ffd700; /* Gold for a beautiful reveal */  
+            animation: fadeIn 2s ease-in;  
+        }  
+        @keyframes fadeIn {  
+            from { opacity: 0; }  
+            to { opacity: 1; }  
+        }  
+    </style>  
+</head>  
+<body>  
+    <h1>A Whisper in the Night</h1>  
+    <p>Dear Niharika, I've hidden a secret just for you. Follow the clues of the heart to uncover it. Are you ready to embark on this mysterious journey?</p>  <div class="puzzle-box">  
+    <h2>The Puzzle of Us</h2>  
+    <p>Here's a riddle to solve: "What is invisible, yet felt by all, grows with care, and can move mountains when shared?"</p>  
+    <p>Enter your answer below:</p>  
+    <input type="text" id="puzzleAnswer" placeholder="Type your answer here...">  
+    <button onclick="checkAnswer()">Unlock the Secret</button>  
+</div>  
+
+<div id="confession" class="confession">  
+    <h2>The Revelation</h2>  
+    <p>Correct! Niharika, the answer is love, and that's what I feel for you. From the moment I met you, you've brightened my world with your smile, your kindness, and your spirit. I confess, I've had a crush on you for so long. Will you give us a chance?</p>  
+    <p>With all my heart, [Your Name]</p>  
+</div>  
+
+<script>  
+    function checkAnswer() {  
+        var userAnswer = document.getElementById('puzzleAnswer').value.toLowerCase().trim();  
+        if (userAnswer === "love") {  // Change this to match your puzzle's answer  
+            document.getElementById('confession').style.display = 'block';  // Reveal the confession  
+        } else {  
+            alert("Not quite right. Think deeper about what connects us.");  // Hint for wrong answer  
+        }  
+    }  
+</script>
+
+</body>  
+</html>
